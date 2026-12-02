@@ -1,44 +1,44 @@
-Privacy Policy for Calc 360
+# Privacy Policy for Calc 360
 
-Last updated: March 16, 2026
+**Last updated:** December 2, 2026
 
-Calc 360 is developed by MBS Studios.
+Calc 360 is developed by **MBS Studios** (`com.mbsstudios.calc360`).
 
-1. INFORMATION WE COLLECT
-Calc 360 does not collect, store, or transmit any personal information.
-The app does not require account creation or login.
+## 1. Information We Collect and Share
+Calc 360 does not require account creation or login, and we do not directly collect your name, email address, or personal files.
 
-2. INTERNET USAGE
-The app connects to the internet solely to fetch live currency exchange
-rates from open.er-api.com. No personal data is sent in this request.
-All other features work fully offline.
+However, the app uses trusted third-party SDKs that automatically collect and share **Device or other IDs** (such as the Android Advertising ID and app instance identifiers) over encrypted connections for:
+- **Advertising or marketing:** Serving and measuring ads via Google AdMob.
+- **App functionality:** Processing and verifying in-app purchases (such as removing ads) via Google Play Billing and RevenueCat.
 
-3. DATA STORED ON YOUR DEVICE
-The app stores the following data locally on your device only:
-- Your theme preference (dark/light)
+## 2. Internet Usage
+The app connects to the internet to:
+- Fetch live currency exchange rates from `open.er-api.com` (no personal data is sent in this request).
+- Load advertisements via Google AdMob and verify in-app purchase status.
+
+All core calculator and converter features work fully offline.
+
+## 3. Data Stored on Your Device
+The app stores the following preferences locally on your device only:
+- Theme preference (dark/light)
 - Number format preference
 - Angle mode preference
-- Cached currency exchange rates
+- Cached currency exchange rates and ad-removal purchase status
 
-This data never leaves your device.
+## 4. Third-Party Services
+Calc 360 integrates the following third-party services, each governed by its own privacy policy:
+- **Google AdMob & Google Play Services:** [https://policies.google.com/privacy](https://policies.google.com/privacy)
+- **RevenueCat** (if used for purchase management): [https://www.revenuecat.com/privacy](https://www.revenuecat.com/privacy)
+- **Exchange Rates API (`open.er-api.com`):** [https://www.exchangerate-api.com/terms](https://www.exchangerate-api.com/terms)
 
-4. THIRD PARTY SERVICES
-The app uses the Exchange Rates API (open.er-api.com) for live currency
-rates. Please refer to their privacy policy for details on their data
-practices.
+## 5. Children's Privacy
+Calc 360 does not knowingly collect personal data from children under the age of 13.
 
-5. CHILDREN'S PRIVACY
-Calc 360 does not knowingly collect data from anyone, including children
-under the age of 13.
+## 6. Changes to This Policy
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date.
 
-6. CHANGES TO THIS POLICY
-We may update this policy from time to time. Any changes will be posted
-on this page with an updated date.
-
-7. CONTACT
-If you have any questions about this policy, contact us at:
-[mbsstudios2@gmail.com]
-
-Developer: MBS Studios
-App: Calc 360
-Package: com.mbsstudios.calc360
+## 7. Contact
+If you have any questions about this policy, contact us at:  
+**Email:** mbsstudios2@gmail.com  
+**Developer:** MBS Studios  
+**App:** Calc 360 (`com.mbsstudios.calc360`)
